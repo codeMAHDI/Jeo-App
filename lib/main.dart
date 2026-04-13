@@ -38,6 +38,7 @@ class MyApp extends StatelessWidget {
           appBarTheme: AppBarTheme(
             toolbarHeight: 65,
             elevation: 0,
+            //djas
             centerTitle: true,
             backgroundColor: AppColors.primary,
             iconTheme: IconThemeData(color: AppColors.white),
